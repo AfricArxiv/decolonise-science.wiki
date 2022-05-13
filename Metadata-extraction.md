@@ -12,7 +12,11 @@ Here is how we extract the data:
 This workflow extracts metadata from our AfricArXiv.org Zenodo community: https://zenodo.org/communities/africarxiv/ for the joint project with [Masakhane.io](https://www.masakhane.io) called Decolonise Science: https://www.masakhane.io/ongoing-projects/masakhane-mt-decolonise-science.
 
 ### Workflow
+- navigate to the [Google Colab notebook](https://colab.research.google.com/drive/1fqn7-IKwe_p5CkiFT0_132VPm5x56pzQ?usp=sharing) and run the three code blocks (hover over and hit the 'play' button)
+- click the files tab (folder icon on the left-hand side)
+- download the 'decolsci_zenodo-extract_...' CSV file by clicking the 'three-dot' icon on the right and selecting 'Download'
 
+#### Previous workflow
 - download the [decolsci_zenodo-stats.sh](https://github.com/AfricArxiv/decolonise-science/blob/master/decolsci_zenodo-stats.sh) shell script to a linux machine or virtual environment
 - run the script: `bash zenodo-community-stats.sh`
 - upload the generated .csv file to the GitHub repository
