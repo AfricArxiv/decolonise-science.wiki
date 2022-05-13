@@ -26,7 +26,7 @@ This workflow extracts metadata from our AfricArXiv.org Zenodo community: https:
 - for JSON responses to parse: https://developers.zenodo.org/#representation 
 - to understand the metadata fields: https://help.zenodo.org/guides/search 
 - original bash script: https://gist.github.com/slint/eb4bcb8bc572a37b9650b8c55e759fc9
-- Colab entry https://colab.research.google.com/drive/1xOJooXM4lBljqFUWAcToGkZKwZwjL4YH#scrollTo=k6xYrbST31lR 
+- Colab entry https://github.com/AfricArxiv/decolonise-science/blob/master/AfricArxiv_stats_on_Zenodo.ipynb
 
 ## Extract from ScienceOpen
 **AfricArXiv submissions on ScienceOpen: [https://www.scienceopen.com/collection/africarxiv](https://www.scienceopen.com/search#('v'~4_'id'~''_'queryType'~1_'context'~('collection'~('id'~'2a0d303c-24e0-4a42-a13d-3484c5df6cc0'_'kind'~0)_'kind'~11)_'kind'~77_'order'~0_'orderLowestFirst'~false_'query'~''_'filters'~!('kind'~132_'latestVersion'~true)_('kind'~42_'not'~false_'query'~'AfricArXiv%20Preprints'_'queryType'~3)*_'hideOthers'~false))**
